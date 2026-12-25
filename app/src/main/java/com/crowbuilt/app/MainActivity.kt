@@ -16,8 +16,8 @@ import android.widget.Toast
 class MainActivity : Activity() {
     private lateinit var content: LinearLayout
     private lateinit var bottomBar: LinearLayout
-    private val screens = listOf("الرئيسية", "الوظيفة الأساسية", "السجل")
-    private val purpose = "تطبيق تحليل صور ذكي: المستخدم يلتقط صورة أو يختارها من المعرض، والتطبيق يحللها ويكشف معلوماتها بدقة - يتعرف على الأشياء والمشاهير والأماكن والنصوص (OCR) والألوان والوجوه. واجهة احترافية فخمة داكنة مع تأثيرات بصرية."
+    private val screens = listOf("الصور", "الألبومات", "المفضلة")
+    private val purpose = "صور الذكي فعّلت بحث عميق + تفكير عميق تلقائياً لأن طلبك يستحق (معلومة حديثة/بحث) 🐦‍⬛ تم البناء يا آرام! ✅  تطبيق ** محلل الصور الذكي ** جاهز:  - **المستودع:** [crow-gallery-e07663](https://github.com/crow1999max-afk/crow-gallery-e07663) - **البناء أخضر:** [GitHub Actions Run #51707522384](https://g"
     private var screen = 0
     private var category = "الكل"
     private var query = ""
@@ -117,7 +117,7 @@ class MainActivity : Activity() {
             orientation = LinearLayout.VERTICAL
             background = CrowDesign.hero()
             setPadding(40, 44, 40, 44) }
-        hero.addView(label("محلل الصور الذكي", 32f,
+        hero.addView(label("Prism Gallery", 32f,
             CrowDesign.text, true))
         hero.addView(label(screens[screen] + " • تجربة فخمة " +
             "سريعة، بحث وتصنيفات وبطاقات احترافية",
